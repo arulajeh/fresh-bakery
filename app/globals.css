@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warmBrown: #6B3E26;
+  --color-cream: #FFF7ED;
+  --color-beige: #EAD7C5;
+  --color-orange: #D97706;
+  --color-green: #6B8E23;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-warmBrown);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: bold;
+    color: var(--color-warmBrown);
+  }
+}
+
+@layer components {
+  .container-custom {
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .container-custom {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container-custom {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+
+  .btn-primary {
+    background-color: var(--color-orange);
+    color: white;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    transition: background-color 200ms;
+  }
+
+  .btn-primary:hover {
+    background-color: color-mix(in srgb, var(--color-orange) 90%, black);
+  }
+
+  .btn-secondary {
+    background-color: var(--color-warmBrown);
+    color: white;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    transition: background-color 200ms;
+  }
+
+  .btn-secondary:hover {
+    background-color: color-mix(in srgb, var(--color-warmBrown) 90%, black);
+  }
+}
